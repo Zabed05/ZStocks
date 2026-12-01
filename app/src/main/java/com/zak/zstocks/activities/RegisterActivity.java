@@ -15,7 +15,7 @@ import com.zak.zstocks.model.User;
 public class RegisterActivity extends AppCompatActivity {
 
     EditText name, email, password, phone;
-    Button registerBtn;
+    Button registerBtn, loginBtn;
     FirebaseAuth auth;
     FirebaseFirestore db;
 
@@ -29,11 +29,17 @@ public class RegisterActivity extends AppCompatActivity {
         password = findViewById(R.id.password);
         phone = findViewById(R.id.phone);
         registerBtn = findViewById(R.id.registerBtn);
+        loginBtn = findViewById(R.id.loginBtn);
 
         auth = FirebaseAuth.getInstance();
         db = FirebaseFirestore.getInstance();
 
         registerBtn.setOnClickListener(v -> registerUser());
+
+        // 🔁 Go to Login Screen
+        loginBtn.setOnClickListener(v -> {
+            startActivity(new Intent(this, LoginActivity.class));
+        });
     }
 
     private void registerUser() {
