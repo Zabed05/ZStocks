@@ -80,6 +80,47 @@
             android:textColor="#FFFFFF"
             android:textStyle="bold" />
 
+        <!-- OR Divider -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OR"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+        <!-- Google Login -->
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/button_outline"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_google"
+                android:scaleType="fitCenter"
+                android:contentDescription="Google logo" />
+
+            <TextView
+                android:id="@+id/googleLoginBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:layout_marginStart="12dp"
+                android:text="Continue with Google"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+
+
         <Button
             android:id="@+id/registerBtn"
             android:layout_width="match_parent"
