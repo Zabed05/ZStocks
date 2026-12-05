@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "322211341882",
+    "project_id": "z-stocks",
+    "storage_bucket": "z-stocks.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322211341882:android:7bef672c8a432831917703",
+        "android_client_info": {
+          "package_name": "com.zak.zstocks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "322211341882-5f039grpoirddtjchtmg4t2s40mqhl3e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.zak.zstocks",
+            "certificate_hash": "1dc5c6322dd1b0f02473e76c332834774961034c"
+          }
+        },
+        {
+          "client_id": "322211341882-97p8lalt65msf1flidhccan3gi0dscoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4a1fI7Nv0O4Ieznx9aZaSzezJf8IwgSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "322211341882-97p8lalt65msf1flidhccan3gi0dscoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
