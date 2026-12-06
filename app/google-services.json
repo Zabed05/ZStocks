@@ -22,6 +22,14 @@
           }
         },
         {
+          "client_id": "322211341882-k9iqp5hgc70t74fife94efko8h0ghmp1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.zak.zstocks",
+            "certificate_hash": "d80a4cd48feac08a963c9a9ff6367c201b4cb14b"
+          }
+        },
+        {
           "client_id": "322211341882-97p8lalt65msf1flidhccan3gi0dscoc.apps.googleusercontent.com",
           "client_type": 3
         }
